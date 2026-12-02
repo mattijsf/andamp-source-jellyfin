@@ -2,6 +2,13 @@
 
 Changes for people who use this source, newest first.
 
+## [0.5.1](https://github.com/mattijsf/andamp-source-jellyfin/compare/v0.5.0...v0.5.1) (2026-12-02)
+
+
+### Changed
+
+* the launcher icon is the source's mark with the cog on the player's green plate, without the old ring ([#10](https://github.com/mattijsf/andamp-source-jellyfin/issues/10)) ([fd854c9](https://github.com/mattijsf/andamp-source-jellyfin/commit/fd854c96fcc7543f40de3159b3a05e9ede6876f5))
+
 ## [0.5.0](https://github.com/mattijsf/andamp-source-jellyfin/compare/v0.4.0...v0.5.0) (2026-10-21)
 
 
